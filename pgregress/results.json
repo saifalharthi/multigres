@@ -5,114 +5,114 @@
       {
         "name": "test_setup",
         "status": "pass",
-        "duration": "175ms",
+        "duration": "177ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/test_setup.patch"
       },
       {
         "name": "boolean",
         "status": "pass",
-        "duration": "72ms"
+        "duration": "74ms"
       },
       {
         "name": "char",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "29ms"
       },
       {
         "name": "name",
         "status": "pass",
-        "duration": "38ms"
+        "duration": "39ms"
       },
       {
         "name": "varchar",
         "status": "pass",
-        "duration": "21ms"
+        "duration": "27ms"
       },
       {
         "name": "text",
         "status": "pass",
-        "duration": "49ms"
+        "duration": "52ms"
       },
       {
         "name": "int2",
         "status": "pass",
-        "duration": "51ms"
+        "duration": "54ms"
       },
       {
         "name": "int4",
         "status": "pass",
-        "duration": "62ms"
+        "duration": "63ms"
       },
       {
         "name": "int8",
         "status": "pass",
-        "duration": "100ms"
+        "duration": "104ms"
       },
       {
         "name": "oid",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "32ms"
       },
       {
         "name": "float4",
         "status": "pass",
-        "duration": "71ms"
+        "duration": "68ms"
       },
       {
         "name": "float8",
         "status": "pass",
-        "duration": "102ms"
+        "duration": "104ms"
       },
       {
         "name": "bit",
         "status": "pass",
-        "duration": "105ms"
+        "duration": "108ms"
       },
       {
         "name": "numeric",
         "status": "pass",
-        "duration": "617ms"
+        "duration": "626ms"
       },
       {
         "name": "txid",
         "status": "pass",
-        "duration": "33ms"
+        "duration": "34ms"
       },
       {
         "name": "uuid",
         "status": "pass",
-        "duration": "41ms"
+        "duration": "40ms"
       },
       {
         "name": "enum",
         "status": "pass",
-        "duration": "123ms"
+        "duration": "125ms"
       },
       {
         "name": "money",
         "status": "pass",
-        "duration": "68ms"
+        "duration": "71ms"
       },
       {
         "name": "rangetypes",
         "status": "pass",
-        "duration": "391ms"
+        "duration": "394ms"
       },
       {
         "name": "pg_lsn",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "28ms"
       },
       {
         "name": "regproc",
         "status": "pass",
-        "duration": "63ms"
+        "duration": "64ms"
       },
       {
         "name": "strings",
         "status": "pass",
-        "duration": "280ms",
+        "duration": "278ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/strings.patch"
       },
@@ -131,7 +131,7 @@
       {
         "name": "point",
         "status": "pass",
-        "duration": "36ms"
+        "duration": "35ms"
       },
       {
         "name": "lseg",
@@ -156,22 +156,22 @@
       {
         "name": "polygon",
         "status": "pass",
-        "duration": "119ms"
+        "duration": "123ms"
       },
       {
         "name": "circle",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "27ms"
       },
       {
         "name": "date",
         "status": "pass",
-        "duration": "150ms"
+        "duration": "153ms"
       },
       {
         "name": "time",
         "status": "pass",
-        "duration": "35ms"
+        "duration": "36ms"
       },
       {
         "name": "timetz",
@@ -181,29 +181,29 @@
       {
         "name": "timestamp",
         "status": "pass",
-        "duration": "430ms"
+        "duration": "431ms"
       },
       {
         "name": "timestamptz",
         "status": "pass",
-        "duration": "547ms"
+        "duration": "553ms"
       },
       {
         "name": "interval",
         "status": "pass",
-        "duration": "245ms",
+        "duration": "251ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/interval.patch"
       },
       {
         "name": "inet",
         "status": "pass",
-        "duration": "83ms"
+        "duration": "84ms"
       },
       {
         "name": "macaddr",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "32ms"
       },
       {
         "name": "macaddr8",
@@ -213,37 +213,37 @@
       {
         "name": "multirangetypes",
         "status": "pass",
-        "duration": "420ms"
+        "duration": "427ms"
       },
       {
         "name": "geometry",
         "status": "pass",
-        "duration": "122ms"
+        "duration": "123ms"
       },
       {
         "name": "horology",
         "status": "pass",
-        "duration": "223ms"
+        "duration": "237ms"
       },
       {
         "name": "tstypes",
         "status": "pass",
-        "duration": "130ms"
+        "duration": "134ms"
       },
       {
         "name": "regex",
         "status": "pass",
-        "duration": "200ms"
+        "duration": "203ms"
       },
       {
         "name": "type_sanity",
         "status": "pass",
-        "duration": "73ms"
+        "duration": "70ms"
       },
       {
         "name": "opr_sanity",
         "status": "pass",
-        "duration": "178ms"
+        "duration": "179ms"
       },
       {
         "name": "misc_sanity",
@@ -258,34 +258,34 @@
       {
         "name": "expressions",
         "status": "pass",
-        "duration": "61ms"
+        "duration": "63ms"
       },
       {
         "name": "unicode",
         "status": "pass",
-        "duration": "18ms"
+        "duration": "22ms"
       },
       {
         "name": "xid",
         "status": "pass",
-        "duration": "58ms"
+        "duration": "54ms"
       },
       {
         "name": "mvcc",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "26ms"
       },
       {
         "name": "database",
         "status": "pass",
-        "duration": "27ms",
+        "duration": "25ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/database.patch"
       },
       {
         "name": "copy",
         "status": "pass",
-        "duration": "95ms"
+        "duration": "97ms"
       },
       {
         "name": "copyselect",
@@ -295,17 +295,17 @@
       {
         "name": "copydml",
         "status": "pass",
-        "duration": "98ms"
+        "duration": "99ms"
       },
       {
         "name": "insert",
         "status": "pass",
-        "duration": "472ms"
+        "duration": "477ms"
       },
       {
         "name": "insert_conflict",
         "status": "pass",
-        "duration": "224ms",
+        "duration": "232ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/insert_conflict.patch"
       },
@@ -319,7 +319,7 @@
       {
         "name": "create_misc",
         "status": "pass",
-        "duration": "79ms"
+        "duration": "80ms"
       },
       {
         "name": "create_operator",
@@ -329,78 +329,78 @@
       {
         "name": "create_procedure",
         "status": "pass",
-        "duration": "92ms"
+        "duration": "93ms"
       },
       {
         "name": "create_table",
         "status": "pass",
-        "duration": "494ms",
+        "duration": "483ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/create_table.patch"
       },
       {
         "name": "create_type",
         "status": "pass",
-        "duration": "71ms"
+        "duration": "74ms"
       },
       {
         "name": "create_schema",
         "status": "pass",
-        "duration": "52ms"
+        "duration": "54ms"
       },
       {
         "name": "create_index",
         "status": "pass",
-        "duration": "763ms",
+        "duration": "775ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/create_index.patch"
       },
       {
         "name": "create_index_spgist",
         "status": "pass",
-        "duration": "269ms"
+        "duration": "274ms"
       },
       {
         "name": "create_view",
         "status": "pass",
-        "duration": "393ms"
+        "duration": "411ms"
       },
       {
         "name": "index_including",
         "status": "pass",
-        "duration": "149ms"
+        "duration": "147ms"
       },
       {
         "name": "index_including_gist",
         "status": "pass",
-        "duration": "125ms"
+        "duration": "127ms"
       },
       {
         "name": "create_aggregate",
         "status": "pass",
-        "duration": "53ms"
+        "duration": "54ms"
       },
       {
         "name": "create_function_sql",
         "status": "pass",
-        "duration": "129ms",
+        "duration": "130ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/create_function_sql.patch"
       },
       {
         "name": "create_cast",
         "status": "pass",
-        "duration": "26ms"
+        "duration": "28ms"
       },
       {
         "name": "constraints",
         "status": "pass",
-        "duration": "246ms"
+        "duration": "252ms"
       },
       {
         "name": "triggers",
         "status": "pass",
-        "duration": "1043ms",
+        "duration": "1071ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/triggers.patch"
       },
@@ -412,17 +412,17 @@
       {
         "name": "inherit",
         "status": "pass",
-        "duration": "796ms"
+        "duration": "810ms"
       },
       {
         "name": "typed_table",
         "status": "pass",
-        "duration": "71ms"
+        "duration": "73ms"
       },
       {
         "name": "vacuum",
         "status": "pass",
-        "duration": "300ms"
+        "duration": "302ms"
       },
       {
         "name": "drop_if_exists",
@@ -434,19 +434,19 @@
       {
         "name": "updatable_views",
         "status": "pass",
-        "duration": "941ms",
+        "duration": "957ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/updatable_views.patch"
       },
       {
         "name": "roleattributes",
         "status": "pass",
-        "duration": "61ms"
+        "duration": "64ms"
       },
       {
         "name": "create_am",
         "status": "pass",
-        "duration": "124ms"
+        "duration": "118ms"
       },
       {
         "name": "hash_func",
@@ -461,17 +461,17 @@
       {
         "name": "infinite_recurse",
         "status": "pass",
-        "duration": "100ms"
+        "duration": "97ms"
       },
       {
         "name": "sanity_check",
         "status": "pass",
-        "duration": "107ms"
+        "duration": "77ms"
       },
       {
         "name": "select_into",
         "status": "pass",
-        "duration": "64ms"
+        "duration": "70ms"
       },
       {
         "name": "select_distinct",
@@ -498,68 +498,68 @@
       {
         "name": "subselect",
         "status": "pass",
-        "duration": "210ms"
+        "duration": "221ms"
       },
       {
         "name": "union",
         "status": "pass",
-        "duration": "167ms",
+        "duration": "160ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/union.patch"
       },
       {
         "name": "case",
         "status": "pass",
-        "duration": "51ms"
+        "duration": "50ms"
       },
       {
         "name": "join",
         "status": "pass",
-        "duration": "573ms",
+        "duration": "578ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/join.patch"
       },
       {
         "name": "aggregates",
         "status": "pass",
-        "duration": "467ms",
+        "duration": "474ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/aggregates.patch"
       },
       {
         "name": "transactions",
         "status": "pass",
-        "duration": "233ms"
+        "duration": "246ms"
       },
       {
         "name": "random",
         "status": "pass",
-        "duration": "57ms"
+        "duration": "50ms"
       },
       {
         "name": "portals",
         "status": "pass",
-        "duration": "185ms"
+        "duration": "191ms"
       },
       {
         "name": "arrays",
         "status": "pass",
-        "duration": "317ms"
+        "duration": "321ms"
       },
       {
         "name": "btree_index",
         "status": "pass",
-        "duration": "536ms"
+        "duration": "534ms"
       },
       {
         "name": "hash_index",
         "status": "pass",
-        "duration": "326ms"
+        "duration": "351ms"
       },
       {
         "name": "update",
         "status": "pass",
-        "duration": "304ms"
+        "duration": "312ms"
       },
       {
         "name": "delete",
@@ -574,7 +574,7 @@
       {
         "name": "prepared_xacts",
         "status": "pass",
-        "duration": "73ms"
+        "duration": "76ms"
       },
       {
         "name": "brin",
@@ -586,28 +586,28 @@
       {
         "name": "gin",
         "status": "pass",
-        "duration": "250ms",
+        "duration": "253ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/gin.patch"
       },
       {
         "name": "gist",
         "status": "pass",
-        "duration": "291ms",
+        "duration": "282ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/gist.patch"
       },
       {
         "name": "spgist",
         "status": "pass",
-        "duration": "212ms",
+        "duration": "161ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/spgist.patch"
       },
       {
         "name": "privileges",
         "status": "pass",
-        "duration": "1105ms",
+        "duration": "1108ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/privileges.patch"
       },
@@ -624,99 +624,99 @@
       {
         "name": "collate",
         "status": "pass",
-        "duration": "150ms"
+        "duration": "149ms"
       },
       {
         "name": "matview",
         "status": "pass",
-        "duration": "270ms"
+        "duration": "272ms"
       },
       {
         "name": "lock",
         "status": "pass",
-        "duration": "89ms"
+        "duration": "91ms"
       },
       {
         "name": "replica_identity",
         "status": "pass",
-        "duration": "137ms"
+        "duration": "139ms"
       },
       {
         "name": "rowsecurity",
         "status": "pass",
-        "duration": "1030ms",
+        "duration": "1031ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/rowsecurity.patch"
       },
       {
         "name": "object_address",
         "status": "pass",
-        "duration": "75ms",
+        "duration": "76ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/object_address.patch"
       },
       {
         "name": "tablesample",
         "status": "pass",
-        "duration": "54ms"
+        "duration": "55ms"
       },
       {
         "name": "groupingsets",
         "status": "pass",
-        "duration": "172ms"
+        "duration": "173ms"
       },
       {
         "name": "drop_operator",
         "status": "pass",
-        "duration": "20ms"
+        "duration": "19ms"
       },
       {
         "name": "password",
         "status": "pass",
-        "duration": "74ms"
+        "duration": "77ms"
       },
       {
         "name": "identity",
         "status": "pass",
-        "duration": "329ms",
+        "duration": "330ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/identity.patch"
       },
       {
         "name": "generated",
         "status": "pass",
-        "duration": "578ms"
+        "duration": "584ms"
       },
       {
         "name": "join_hash",
         "status": "pass",
-        "duration": "563ms",
+        "duration": "581ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/join_hash.patch"
       },
       {
         "name": "brin_bloom",
         "status": "pass",
-        "duration": "56ms",
+        "duration": "57ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/brin_bloom.patch"
       },
       {
         "name": "brin_multi",
         "status": "pass",
-        "duration": "174ms",
+        "duration": "176ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/brin_multi.patch"
       },
       {
         "name": "create_table_like",
         "status": "pass",
-        "duration": "330ms"
+        "duration": "336ms"
       },
       {
         "name": "alter_generic",
         "status": "pass",
-        "duration": "234ms",
+        "duration": "236ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/alter_generic.patch"
       },
@@ -728,7 +728,7 @@
       {
         "name": "misc",
         "status": "pass",
-        "duration": "80ms"
+        "duration": "79ms"
       },
       {
         "name": "async",
@@ -743,7 +743,7 @@
       {
         "name": "merge",
         "status": "pass",
-        "duration": "446ms",
+        "duration": "454ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/merge.patch"
       },
@@ -757,12 +757,12 @@
       {
         "name": "sysviews",
         "status": "pass",
-        "duration": "68ms"
+        "duration": "67ms"
       },
       {
         "name": "tsrf",
         "status": "pass",
-        "duration": "56ms"
+        "duration": "57ms"
       },
       {
         "name": "tid",
@@ -772,7 +772,7 @@
       {
         "name": "tidscan",
         "status": "pass",
-        "duration": "43ms"
+        "duration": "41ms"
       },
       {
         "name": "tidrangescan",
@@ -782,7 +782,7 @@
       {
         "name": "collate.utf8",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "24ms"
       },
       {
         "name": "collate.icu.utf8",
@@ -792,21 +792,21 @@
       {
         "name": "incremental_sort",
         "status": "pass",
-        "duration": "110ms",
+        "duration": "113ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/incremental_sort.patch"
       },
       {
         "name": "create_role",
         "status": "pass",
-        "duration": "113ms",
+        "duration": "114ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/create_role.patch"
       },
       {
         "name": "rules",
         "status": "pass",
-        "duration": "573ms"
+        "duration": "596ms"
       },
       {
         "name": "psql",
@@ -818,7 +818,7 @@
       {
         "name": "psql_crosstab",
         "status": "pass",
-        "duration": "32ms"
+        "duration": "33ms"
       },
       {
         "name": "amutils",
@@ -828,14 +828,14 @@
       {
         "name": "stats_ext",
         "status": "pass",
-        "duration": "1024ms",
+        "duration": "1040ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/stats_ext.patch"
       },
       {
         "name": "collate.linux.utf8",
         "status": "pass",
-        "duration": "10ms"
+        "duration": "9ms"
       },
       {
         "name": "collate.windows.win1252",
@@ -845,43 +845,43 @@
       {
         "name": "select_parallel",
         "status": "pass",
-        "duration": "540ms",
+        "duration": "510ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/select_parallel.patch"
       },
       {
         "name": "write_parallel",
         "status": "pass",
-        "duration": "52ms"
+        "duration": "50ms"
       },
       {
         "name": "vacuum_parallel",
         "status": "pass",
-        "duration": "61ms"
+        "duration": "60ms"
       },
       {
         "name": "maintain_every",
         "status": "pass",
-        "duration": "26ms"
+        "duration": "24ms"
       },
       {
         "name": "publication",
         "status": "pass",
-        "duration": "777ms",
+        "duration": "778ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/publication.patch"
       },
       {
         "name": "subscription",
         "status": "pass",
-        "duration": "105ms",
+        "duration": "104ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/subscription.patch"
       },
       {
         "name": "select_views",
         "status": "pass",
-        "duration": "84ms"
+        "duration": "86ms"
       },
       {
         "name": "portals_p2",
@@ -891,19 +891,19 @@
       {
         "name": "foreign_key",
         "status": "pass",
-        "duration": "1240ms",
+        "duration": "1254ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/foreign_key.patch"
       },
       {
         "name": "cluster",
         "status": "pass",
-        "duration": "242ms"
+        "duration": "248ms"
       },
       {
         "name": "dependency",
         "status": "pass",
-        "duration": "68ms",
+        "duration": "69ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/dependency.patch"
       },
@@ -917,89 +917,89 @@
       {
         "name": "bitmapops",
         "status": "pass",
-        "duration": "137ms"
+        "duration": "146ms"
       },
       {
         "name": "combocid",
         "status": "pass",
-        "duration": "41ms"
+        "duration": "42ms"
       },
       {
         "name": "tsearch",
         "status": "pass",
-        "duration": "349ms"
+        "duration": "351ms"
       },
       {
         "name": "tsdicts",
         "status": "pass",
-        "duration": "86ms"
+        "duration": "85ms"
       },
       {
         "name": "foreign_data",
         "status": "pass",
-        "duration": "866ms",
+        "duration": "872ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/foreign_data.patch"
       },
       {
         "name": "window",
         "status": "pass",
-        "duration": "287ms",
+        "duration": "292ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/window.patch"
       },
       {
         "name": "xmlmap",
         "status": "pass",
-        "duration": "29ms",
+        "duration": "28ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/xmlmap.patch"
       },
       {
         "name": "functional_deps",
         "status": "pass",
-        "duration": "44ms",
+        "duration": "45ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/functional_deps.patch"
       },
       {
         "name": "advisory_lock",
         "status": "pass",
-        "duration": "33ms"
+        "duration": "34ms"
       },
       {
         "name": "indirect_toast",
         "status": "pass",
-        "duration": "126ms"
+        "duration": "124ms"
       },
       {
         "name": "equivclass",
         "status": "pass",
-        "duration": "75ms"
+        "duration": "77ms"
       },
       {
         "name": "json",
         "status": "pass",
-        "duration": "276ms",
+        "duration": "279ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/json.patch"
       },
       {
         "name": "jsonb",
         "status": "pass",
-        "duration": "602ms",
+        "duration": "611ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/jsonb.patch"
       },
       {
         "name": "json_encoding",
         "status": "pass",
-        "duration": "32ms"
+        "duration": "33ms"
       },
       {
         "name": "jsonpath",
         "status": "pass",
-        "duration": "130ms"
+        "duration": "129ms"
       },
       {
         "name": "jsonpath_encoding",
@@ -1009,71 +1009,71 @@
       {
         "name": "jsonb_jsonpath",
         "status": "pass",
-        "duration": "436ms"
+        "duration": "440ms"
       },
       {
         "name": "sqljson",
         "status": "pass",
-        "duration": "145ms",
+        "duration": "146ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/sqljson.patch"
       },
       {
         "name": "sqljson_queryfuncs",
         "status": "pass",
-        "duration": "214ms",
+        "duration": "230ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/sqljson_queryfuncs.patch"
       },
       {
         "name": "sqljson_jsontable",
         "status": "pass",
-        "duration": "124ms",
+        "duration": "111ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/sqljson_jsontable.patch"
       },
       {
         "name": "plancache",
         "status": "pass",
-        "duration": "83ms",
+        "duration": "84ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/plancache.patch"
       },
       {
         "name": "limit",
         "status": "pass",
-        "duration": "84ms"
+        "duration": "80ms"
       },
       {
         "name": "plpgsql",
         "status": "pass",
-        "duration": "797ms",
+        "duration": "831ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/plpgsql.patch"
       },
       {
         "name": "copy2",
         "status": "pass",
-        "duration": "218ms"
+        "duration": "204ms"
       },
       {
         "name": "temp",
         "status": "pass",
-        "duration": "123ms",
+        "duration": "126ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/temp.patch"
       },
       {
         "name": "domain",
         "status": "pass",
-        "duration": "396ms",
+        "duration": "398ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/domain.patch"
       },
       {
         "name": "rangefuncs",
         "status": "pass",
-        "duration": "307ms"
+        "duration": "315ms"
       },
       {
         "name": "prepare",
@@ -1085,135 +1085,135 @@
       {
         "name": "conversion",
         "status": "pass",
-        "duration": "70ms"
+        "duration": "71ms"
       },
       {
         "name": "truncate",
         "status": "pass",
-        "duration": "190ms"
+        "duration": "202ms"
       },
       {
         "name": "alter_table",
         "status": "pass",
-        "duration": "2015ms",
+        "duration": "1970ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/alter_table.patch"
       },
       {
         "name": "sequence",
         "status": "pass",
-        "duration": "197ms",
+        "duration": "213ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/sequence.patch"
       },
       {
         "name": "polymorphism",
         "status": "pass",
-        "duration": "309ms"
+        "duration": "301ms"
       },
       {
         "name": "rowtypes",
         "status": "pass",
-        "duration": "185ms"
+        "duration": "184ms"
       },
       {
         "name": "returning",
         "status": "pass",
-        "duration": "62ms"
+        "duration": "67ms"
       },
       {
         "name": "largeobject",
         "status": "pass",
-        "duration": "85ms",
+        "duration": "84ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/largeobject.patch"
       },
       {
         "name": "with",
         "status": "pass",
-        "duration": "235ms",
+        "duration": "236ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/with.patch"
       },
       {
         "name": "xml",
         "status": "pass",
-        "duration": "171ms",
+        "duration": "184ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/xml.patch"
       },
       {
         "name": "partition_join",
         "status": "pass",
-        "duration": "731ms"
+        "duration": "701ms"
       },
       {
         "name": "partition_prune",
         "status": "pass",
-        "duration": "687ms",
+        "duration": "716ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/partition_prune.patch"
       },
       {
         "name": "reloptions",
         "status": "pass",
-        "duration": "59ms"
+        "duration": "58ms"
       },
       {
         "name": "hash_part",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "32ms"
       },
       {
         "name": "indexing",
         "status": "pass",
-        "duration": "840ms"
+        "duration": "843ms"
       },
       {
         "name": "partition_aggregate",
         "status": "pass",
-        "duration": "352ms"
+        "duration": "339ms"
       },
       {
         "name": "partition_info",
         "status": "pass",
-        "duration": "67ms"
+        "duration": "68ms"
       },
       {
         "name": "tuplesort",
         "status": "pass",
-        "duration": "330ms"
+        "duration": "322ms"
       },
       {
         "name": "explain",
         "status": "pass",
-        "duration": "56ms",
+        "duration": "57ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/explain.patch"
       },
       {
         "name": "compression",
         "status": "pass",
-        "duration": "182ms"
+        "duration": "201ms"
       },
       {
         "name": "memoize",
         "status": "pass",
-        "duration": "89ms",
+        "duration": "87ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/memoize.patch"
       },
       {
         "name": "stats",
         "status": "pass",
-        "duration": "899ms",
+        "duration": "877ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/stats.patch"
       },
       {
         "name": "predicate",
         "status": "pass",
-        "duration": "39ms"
+        "duration": "40ms"
       },
       {
         "name": "oidjoins",
@@ -1225,24 +1225,24 @@
       {
         "name": "event_trigger",
         "status": "pass",
-        "duration": "228ms"
+        "duration": "220ms"
       },
       {
         "name": "event_trigger_login",
         "status": "pass",
-        "duration": "31ms",
+        "duration": "30ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/event_trigger_login.patch"
       },
       {
         "name": "fast_default",
         "status": "pass",
-        "duration": "263ms"
+        "duration": "288ms"
       },
       {
         "name": "tablespace",
         "status": "pass",
-        "duration": "500ms"
+        "duration": "513ms"
       }
     ]
   },
@@ -1252,47 +1252,47 @@
       {
         "name": "read-only-anomaly",
         "status": "pass",
-        "duration": "35ms"
+        "duration": "34ms"
       },
       {
         "name": "read-only-anomaly-2",
         "status": "pass",
-        "duration": "38ms"
+        "duration": "36ms"
       },
       {
         "name": "read-only-anomaly-3",
         "status": "pass",
-        "duration": "58ms"
+        "duration": "56ms"
       },
       {
         "name": "read-write-unique",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "43ms"
       },
       {
         "name": "read-write-unique-2",
         "status": "pass",
-        "duration": "44ms"
+        "duration": "42ms"
       },
       {
         "name": "read-write-unique-3",
         "status": "pass",
-        "duration": "37ms"
+        "duration": "35ms"
       },
       {
         "name": "read-write-unique-4",
         "status": "pass",
-        "duration": "72ms"
+        "duration": "71ms"
       },
       {
         "name": "simple-write-skew",
         "status": "pass",
-        "duration": "51ms"
+        "duration": "48ms"
       },
       {
         "name": "receipt-report",
         "status": "pass",
-        "duration": "9581ms"
+        "duration": "8927ms"
       },
       {
         "name": "temporal-range-integrity",
@@ -1302,12 +1302,12 @@
       {
         "name": "project-manager",
         "status": "pass",
-        "duration": "162ms"
+        "duration": "163ms"
       },
       {
         "name": "classroom-scheduling",
         "status": "pass",
-        "duration": "151ms"
+        "duration": "149ms"
       },
       {
         "name": "total-cash",
@@ -1322,57 +1322,57 @@
       {
         "name": "ri-trigger",
         "status": "pass",
-        "duration": "91ms"
+        "duration": "89ms"
       },
       {
         "name": "partial-index",
         "status": "pass",
-        "duration": "277ms"
+        "duration": "262ms"
       },
       {
         "name": "two-ids",
         "status": "pass",
-        "duration": "610ms"
+        "duration": "617ms"
       },
       {
         "name": "multiple-row-versions",
         "status": "pass",
-        "duration": "831ms"
+        "duration": "815ms"
       },
       {
         "name": "index-only-scan",
         "status": "pass",
-        "duration": "173ms"
+        "duration": "165ms"
       },
       {
         "name": "predicate-lock-hot-tuple",
         "status": "pass",
-        "duration": "26ms"
+        "duration": "25ms"
       },
       {
         "name": "update-conflict-out",
         "status": "pass",
-        "duration": "52ms"
+        "duration": "43ms"
       },
       {
         "name": "deadlock-simple",
         "status": "pass",
-        "duration": "46ms"
+        "duration": "49ms"
       },
       {
         "name": "deadlock-hard",
         "status": "pass",
-        "duration": "752ms"
+        "duration": "756ms"
       },
       {
         "name": "deadlock-soft",
         "status": "pass",
-        "duration": "182ms"
+        "duration": "181ms"
       },
       {
         "name": "deadlock-soft-2",
         "status": "pass",
-        "duration": "214ms"
+        "duration": "213ms"
       },
       {
         "name": "deadlock-parallel",
@@ -1382,94 +1382,94 @@
       {
         "name": "detach-partition-concurrently-1",
         "status": "pass",
-        "duration": "559ms"
+        "duration": "547ms"
       },
       {
         "name": "detach-partition-concurrently-2",
         "status": "pass",
-        "duration": "156ms"
+        "duration": "153ms"
       },
       {
         "name": "detach-partition-concurrently-3",
         "status": "pass",
-        "duration": "432ms"
+        "duration": "422ms"
       },
       {
         "name": "detach-partition-concurrently-4",
         "status": "pass",
-        "duration": "522ms"
+        "duration": "505ms"
       },
       {
         "name": "fk-contention",
         "status": "pass",
-        "duration": "34ms"
+        "duration": "33ms"
       },
       {
         "name": "fk-deadlock",
         "status": "pass",
-        "duration": "207ms"
+        "duration": "201ms"
       },
       {
         "name": "fk-deadlock2",
         "status": "pass",
-        "duration": "209ms"
+        "duration": "197ms"
       },
       {
         "name": "fk-partitioned-1",
         "status": "pass",
-        "duration": "198ms"
+        "duration": "196ms"
       },
       {
         "name": "fk-partitioned-2",
         "status": "pass",
-        "duration": "137ms"
+        "duration": "133ms"
       },
       {
         "name": "fk-snapshot",
         "status": "pass",
-        "duration": "144ms"
+        "duration": "131ms"
       },
       {
         "name": "subxid-overflow",
         "status": "pass",
-        "duration": "79ms"
+        "duration": "77ms"
       },
       {
         "name": "eval-plan-qual",
         "status": "pass",
-        "duration": "1232ms"
+        "duration": "1197ms"
       },
       {
         "name": "eval-plan-qual-trigger",
         "status": "pass",
-        "duration": "1023ms"
+        "duration": "1007ms"
       },
       {
         "name": "inplace-inval",
         "status": "pass",
-        "duration": "37ms"
+        "duration": "35ms"
       },
       {
         "name": "intra-grant-inplace",
         "status": "pass",
-        "duration": "330ms"
+        "duration": "326ms"
       },
       {
         "name": "intra-grant-inplace-db",
         "status": "pass",
-        "duration": "65ms",
+        "duration": "63ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/isolation/intra-grant-inplace-db.patch"
       },
       {
         "name": "lock-update-delete",
         "status": "pass",
-        "duration": "611ms"
+        "duration": "603ms"
       },
       {
         "name": "lock-update-traversal",
         "status": "pass",
-        "duration": "66ms"
+        "duration": "65ms"
       },
       {
         "name": "inherit-temp",
@@ -1479,144 +1479,144 @@
       {
         "name": "temp-schema-cleanup",
         "status": "pass",
-        "duration": "76ms"
+        "duration": "77ms"
       },
       {
         "name": "insert-conflict-do-nothing",
         "status": "pass",
-        "duration": "54ms"
+        "duration": "53ms"
       },
       {
         "name": "insert-conflict-do-nothing-2",
         "status": "pass",
-        "duration": "130ms"
+        "duration": "128ms"
       },
       {
         "name": "insert-conflict-do-update",
         "status": "pass",
-        "duration": "62ms"
+        "duration": "55ms"
       },
       {
         "name": "insert-conflict-do-update-2",
         "status": "pass",
-        "duration": "54ms"
+        "duration": "53ms"
       },
       {
         "name": "insert-conflict-do-update-3",
         "status": "pass",
-        "duration": "37ms"
+        "duration": "36ms"
       },
       {
         "name": "insert-conflict-specconflict",
         "status": "pass",
-        "duration": "1326ms",
+        "duration": "1305ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/isolation/insert-conflict-specconflict.patch"
       },
       {
         "name": "merge-insert-update",
         "status": "pass",
-        "duration": "117ms"
+        "duration": "111ms"
       },
       {
         "name": "merge-delete",
         "status": "pass",
-        "duration": "279ms"
+        "duration": "275ms"
       },
       {
         "name": "merge-update",
         "status": "pass",
-        "duration": "223ms"
+        "duration": "224ms"
       },
       {
         "name": "merge-match-recheck",
         "status": "pass",
-        "duration": "313ms"
+        "duration": "310ms"
       },
       {
         "name": "merge-join",
         "status": "pass",
-        "duration": "88ms"
+        "duration": "86ms"
       },
       {
         "name": "delete-abort-savept",
         "status": "pass",
-        "duration": "186ms"
+        "duration": "188ms"
       },
       {
         "name": "delete-abort-savept-2",
         "status": "pass",
-        "duration": "92ms"
+        "duration": "91ms"
       },
       {
         "name": "aborted-keyrevoke",
         "status": "pass",
-        "duration": "166ms"
+        "duration": "171ms"
       },
       {
         "name": "multixact-no-deadlock",
         "status": "pass",
-        "duration": "68ms"
+        "duration": "67ms"
       },
       {
         "name": "multixact-no-forget",
         "status": "pass",
-        "duration": "125ms"
+        "duration": "121ms"
       },
       {
         "name": "lock-committed-update",
         "status": "pass",
-        "duration": "690ms"
+        "duration": "673ms"
       },
       {
         "name": "lock-committed-keyupdate",
         "status": "pass",
-        "duration": "641ms"
+        "duration": "625ms"
       },
       {
         "name": "update-locked-tuple",
         "status": "pass",
-        "duration": "63ms"
+        "duration": "61ms"
       },
       {
         "name": "reindex-concurrently",
         "status": "pass",
-        "duration": "257ms"
+        "duration": "248ms"
       },
       {
         "name": "reindex-concurrently-toast",
         "status": "pass",
-        "duration": "1056ms"
+        "duration": "1041ms"
       },
       {
         "name": "reindex-schema",
         "status": "pass",
-        "duration": "86ms"
+        "duration": "84ms"
       },
       {
         "name": "propagate-lock-delete",
         "status": "pass",
-        "duration": "229ms"
+        "duration": "217ms"
       },
       {
         "name": "tuplelock-conflict",
         "status": "pass",
-        "duration": "387ms"
+        "duration": "380ms"
       },
       {
         "name": "tuplelock-update",
         "status": "pass",
-        "duration": "277ms"
+        "duration": "273ms"
       },
       {
         "name": "tuplelock-upgrade-no-deadlock",
         "status": "pass",
-        "duration": "749ms"
+        "duration": "731ms"
       },
       {
         "name": "tuplelock-partition",
         "status": "pass",
-        "duration": "47ms"
+        "duration": "48ms"
       },
       {
         "name": "freeze-the-dead",
@@ -1626,27 +1626,27 @@
       {
         "name": "nowait",
         "status": "pass",
-        "duration": "50ms"
+        "duration": "48ms"
       },
       {
         "name": "nowait-2",
         "status": "pass",
-        "duration": "36ms"
+        "duration": "34ms"
       },
       {
         "name": "nowait-3",
         "status": "pass",
-        "duration": "56ms"
+        "duration": "53ms"
       },
       {
         "name": "nowait-4",
         "status": "pass",
-        "duration": "75ms"
+        "duration": "74ms"
       },
       {
         "name": "nowait-5",
         "status": "pass",
-        "duration": "76ms"
+        "duration": "67ms"
       },
       {
         "name": "skip-locked",
@@ -1656,193 +1656,193 @@
       {
         "name": "skip-locked-2",
         "status": "pass",
-        "duration": "35ms"
+        "duration": "37ms"
       },
       {
         "name": "skip-locked-3",
         "status": "pass",
-        "duration": "56ms"
+        "duration": "54ms"
       },
       {
         "name": "skip-locked-4",
         "status": "pass",
-        "duration": "77ms"
+        "duration": "74ms"
       },
       {
         "name": "drop-index-concurrently-1",
         "status": "pass",
-        "duration": "99ms"
+        "duration": "97ms"
       },
       {
         "name": "multiple-cic",
         "status": "pass",
-        "duration": "40ms"
+        "duration": "38ms"
       },
       {
         "name": "alter-table-1",
         "status": "pass",
-        "duration": "1785ms"
+        "duration": "1763ms"
       },
       {
         "name": "alter-table-2",
         "status": "pass",
-        "duration": "700ms"
+        "duration": "690ms"
       },
       {
         "name": "alter-table-3",
         "status": "pass",
-        "duration": "610ms"
+        "duration": "597ms"
       },
       {
         "name": "alter-table-4",
         "status": "pass",
-        "duration": "90ms"
+        "duration": "88ms"
       },
       {
         "name": "create-trigger",
         "status": "pass",
-        "duration": "281ms"
+        "duration": "277ms"
       },
       {
         "name": "sequence-ddl",
         "status": "pass",
-        "duration": "90ms"
+        "duration": "85ms"
       },
       {
         "name": "async-notify",
         "status": "pass",
-        "duration": "73ms",
+        "duration": "69ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/isolation/async-notify.patch"
       },
       {
         "name": "vacuum-no-cleanup-lock",
         "status": "pass",
-        "duration": "90ms"
+        "duration": "84ms"
       },
       {
         "name": "timeouts",
         "status": "pass",
-        "duration": "149ms"
+        "duration": "143ms"
       },
       {
         "name": "vacuum-concurrent-drop",
         "status": "pass",
-        "duration": "122ms"
+        "duration": "116ms"
       },
       {
         "name": "vacuum-conflict",
         "status": "pass",
-        "duration": "167ms"
+        "duration": "161ms"
       },
       {
         "name": "vacuum-skip-locked",
         "status": "pass",
-        "duration": "117ms"
+        "duration": "113ms"
       },
       {
         "name": "stats",
         "status": "pass",
-        "duration": "804ms",
+        "duration": "789ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/isolation/stats.patch"
       },
       {
         "name": "horizons",
         "status": "pass",
-        "duration": "81ms"
+        "duration": "76ms"
       },
       {
         "name": "predicate-hash",
         "status": "pass",
-        "duration": "360ms"
+        "duration": "353ms"
       },
       {
         "name": "predicate-gist",
         "status": "pass",
-        "duration": "476ms"
+        "duration": "457ms"
       },
       {
         "name": "predicate-gin",
         "status": "pass",
-        "duration": "486ms"
+        "duration": "481ms"
       },
       {
         "name": "partition-concurrent-attach",
         "status": "pass",
-        "duration": "85ms"
+        "duration": "82ms"
       },
       {
         "name": "partition-drop-index-locking",
         "status": "pass",
-        "duration": "118ms",
+        "duration": "114ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/isolation/partition-drop-index-locking.patch"
       },
       {
         "name": "partition-key-update-1",
         "status": "pass",
-        "duration": "280ms"
+        "duration": "269ms"
       },
       {
         "name": "partition-key-update-2",
         "status": "pass",
-        "duration": "93ms"
+        "duration": "88ms"
       },
       {
         "name": "partition-key-update-3",
         "status": "pass",
-        "duration": "288ms"
+        "duration": "275ms"
       },
       {
         "name": "partition-key-update-4",
         "status": "pass",
-        "duration": "113ms"
+        "duration": "105ms"
       },
       {
         "name": "plpgsql-toast",
         "status": "pass",
-        "duration": "226ms"
+        "duration": "227ms"
       },
       {
         "name": "cluster-conflict",
         "status": "pass",
-        "duration": "67ms"
+        "duration": "61ms"
       },
       {
         "name": "cluster-conflict-partition",
         "status": "pass",
-        "duration": "77ms"
+        "duration": "74ms"
       },
       {
         "name": "truncate-conflict",
         "status": "pass",
-        "duration": "95ms"
+        "duration": "93ms"
       },
       {
         "name": "serializable-parallel",
         "status": "pass",
-        "duration": "44ms"
+        "duration": "42ms"
       },
       {
         "name": "serializable-parallel-2",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "32ms"
       },
       {
         "name": "serializable-parallel-3",
         "status": "pass",
-        "duration": "47ms"
+        "duration": "46ms"
       },
       {
         "name": "matview-write-skew",
         "status": "pass",
-        "duration": "102ms"
+        "duration": "97ms"
       },
       {
         "name": "lock-nowait",
         "status": "pass",
-        "duration": "50ms"
+        "duration": "48ms"
       }
     ]
   },
@@ -1867,12 +1867,12 @@
       {
         "name": "btree_gin/int8",
         "status": "pass",
-        "duration": "22ms"
+        "duration": "21ms"
       },
       {
         "name": "btree_gin/float4",
         "status": "pass",
-        "duration": "17ms"
+        "duration": "18ms"
       },
       {
         "name": "btree_gin/float8",
@@ -1897,17 +1897,17 @@
       {
         "name": "btree_gin/timestamptz",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "16ms"
       },
       {
         "name": "btree_gin/time",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "15ms"
       },
       {
         "name": "btree_gin/timetz",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "15ms"
       },
       {
         "name": "btree_gin/date",
@@ -1917,22 +1917,22 @@
       {
         "name": "btree_gin/interval",
         "status": "pass",
-        "duration": "15ms"
+        "duration": "14ms"
       },
       {
         "name": "btree_gin/macaddr",
         "status": "pass",
-        "duration": "16ms"
+        "duration": "15ms"
       },
       {
         "name": "btree_gin/macaddr8",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "15ms"
       },
       {
         "name": "btree_gin/inet",
         "status": "pass",
-        "duration": "15ms"
+        "duration": "14ms"
       },
       {
         "name": "btree_gin/cidr",
@@ -1947,7 +1947,7 @@
       {
         "name": "btree_gin/varchar",
         "status": "pass",
-        "duration": "15ms"
+        "duration": "17ms"
       },
       {
         "name": "btree_gin/char",
@@ -1977,12 +1977,12 @@
       {
         "name": "btree_gin/enum",
         "status": "pass",
-        "duration": "82ms"
+        "duration": "81ms"
       },
       {
         "name": "btree_gin/uuid",
         "status": "pass",
-        "duration": "20ms"
+        "duration": "19ms"
       },
       {
         "name": "btree_gin/name",
@@ -1992,17 +1992,17 @@
       {
         "name": "btree_gin/bool",
         "status": "pass",
-        "duration": "21ms"
+        "duration": "23ms"
       },
       {
         "name": "btree_gin/bpchar",
         "status": "pass",
-        "duration": "18ms"
+        "duration": "20ms"
       },
       {
         "name": "btree_gist/init",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "26ms"
       },
       {
         "name": "btree_gist/int2",
@@ -2027,17 +2027,17 @@
       {
         "name": "btree_gist/float8",
         "status": "pass",
-        "duration": "26ms"
+        "duration": "24ms"
       },
       {
         "name": "btree_gist/cash",
         "status": "pass",
-        "duration": "23ms"
+        "duration": "22ms"
       },
       {
         "name": "btree_gist/oid",
         "status": "pass",
-        "duration": "20ms"
+        "duration": "19ms"
       },
       {
         "name": "btree_gist/timestamp",
@@ -2052,22 +2052,22 @@
       {
         "name": "btree_gist/time",
         "status": "pass",
-        "duration": "22ms"
+        "duration": "23ms"
       },
       {
         "name": "btree_gist/timetz",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "44ms"
       },
       {
         "name": "btree_gist/date",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "23ms"
       },
       {
         "name": "btree_gist/interval",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "26ms"
       },
       {
         "name": "btree_gist/macaddr",
@@ -2107,12 +2107,12 @@
       {
         "name": "btree_gist/bytea",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "29ms"
       },
       {
         "name": "btree_gist/bit",
         "status": "pass",
-        "duration": "23ms"
+        "duration": "22ms"
       },
       {
         "name": "btree_gist/varbit",
@@ -2122,7 +2122,7 @@
       {
         "name": "btree_gist/numeric",
         "status": "pass",
-        "duration": "42ms"
+        "duration": "43ms"
       },
       {
         "name": "btree_gist/uuid",
@@ -2132,12 +2132,12 @@
       {
         "name": "btree_gist/not_equal",
         "status": "pass",
-        "duration": "28ms"
+        "duration": "27ms"
       },
       {
         "name": "btree_gist/enum",
         "status": "pass",
-        "duration": "23ms"
+        "duration": "24ms"
       },
       {
         "name": "btree_gist/bool",
@@ -2152,14 +2152,14 @@
       {
         "name": "citext/create_index_acl",
         "status": "pass",
-        "duration": "26ms",
+        "duration": "25ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/contrib/citext/create_index_acl.patch"
       },
       {
         "name": "citext/citext",
         "status": "pass",
-        "duration": "319ms"
+        "duration": "323ms"
       },
       {
         "name": "citext/citext_utf8",
@@ -2169,17 +2169,17 @@
       {
         "name": "cube/cube",
         "status": "pass",
-        "duration": "210ms"
+        "duration": "212ms"
       },
       {
         "name": "cube/cube_sci",
         "status": "pass",
-        "duration": "16ms"
+        "duration": "17ms"
       },
       {
         "name": "earthdistance/earthdistance",
         "status": "pass",
-        "duration": "167ms"
+        "duration": "168ms"
       },
       {
         "name": "file_fdw/file_fdw",
@@ -2196,12 +2196,12 @@
       {
         "name": "fuzzystrmatch/fuzzystrmatch_utf8",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "13ms"
       },
       {
         "name": "hstore/hstore",
         "status": "pass",
-        "duration": "591ms"
+        "duration": "588ms"
       },
       {
         "name": "hstore/hstore_utf8",
@@ -2211,32 +2211,32 @@
       {
         "name": "ltree/ltree",
         "status": "pass",
-        "duration": "315ms"
+        "duration": "319ms"
       },
       {
         "name": "pg_prewarm/pg_prewarm",
         "status": "pass",
-        "duration": "15ms"
+        "duration": "14ms"
       },
       {
         "name": "pg_trgm/pg_trgm",
         "status": "pass",
-        "duration": "333ms"
+        "duration": "334ms"
       },
       {
         "name": "pg_trgm/pg_word_trgm",
         "status": "pass",
-        "duration": "51ms"
+        "duration": "53ms"
       },
       {
         "name": "pg_trgm/pg_strict_word_trgm",
         "status": "pass",
-        "duration": "52ms"
+        "duration": "51ms"
       },
       {
         "name": "pg_walinspect/pg_walinspect",
         "status": "pass",
-        "duration": "65ms",
+        "duration": "66ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/contrib/pg_walinspect/pg_walinspect.patch"
       },
@@ -2250,7 +2250,7 @@
       {
         "name": "pgcrypto/init",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "12ms"
       },
       {
         "name": "pgcrypto/md5",
@@ -2265,12 +2265,12 @@
       {
         "name": "pgcrypto/hmac-md5",
         "status": "pass",
-        "duration": "12ms"
+        "duration": "11ms"
       },
       {
         "name": "pgcrypto/hmac-sha1",
         "status": "pass",
-        "duration": "12ms"
+        "duration": "11ms"
       },
       {
         "name": "pgcrypto/blowfish",
@@ -2285,7 +2285,7 @@
       {
         "name": "pgcrypto/sha2",
         "status": "pass",
-        "duration": "18ms"
+        "duration": "20ms"
       },
       {
         "name": "pgcrypto/des",
@@ -2295,7 +2295,7 @@
       {
         "name": "pgcrypto/3des",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "12ms"
       },
       {
         "name": "pgcrypto/cast5",
@@ -2305,7 +2305,7 @@
       {
         "name": "pgcrypto/crypt-des",
         "status": "pass",
-        "duration": "16ms"
+        "duration": "15ms"
       },
       {
         "name": "pgcrypto/crypt-md5",
@@ -2320,7 +2320,7 @@
       {
         "name": "pgcrypto/crypt-xdes",
         "status": "pass",
-        "duration": "21ms"
+        "duration": "17ms"
       },
       {
         "name": "pgcrypto/pgp-armor",
@@ -2330,22 +2330,22 @@
       {
         "name": "pgcrypto/pgp-decrypt",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "33ms"
       },
       {
         "name": "pgcrypto/pgp-encrypt",
         "status": "pass",
-        "duration": "259ms"
+        "duration": "257ms"
       },
       {
         "name": "pgcrypto/pgp-encrypt-md5",
         "status": "pass",
-        "duration": "10ms"
+        "duration": "9ms"
       },
       {
         "name": "pgcrypto/pgp-compression",
         "status": "pass",
-        "duration": "20ms"
+        "duration": "19ms"
       },
       {
         "name": "pgcrypto/pgp-pubkey-decrypt",
@@ -2370,12 +2370,12 @@
       {
         "name": "unaccent/unaccent",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "26ms"
       },
       {
         "name": "uuid-ossp/uuid_ossp",
         "status": "pass",
-        "duration": "57ms"
+        "duration": "59ms"
       }
     ]
   },
@@ -2385,14 +2385,14 @@
       {
         "name": "http/http",
         "status": "pass",
-        "duration": "28490ms",
+        "duration": "28861ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/http/http.patch"
       },
       {
         "name": "hypopg/hypopg",
         "status": "pass",
-        "duration": "110ms",
+        "duration": "108ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/hypopg/hypopg.patch"
       },
@@ -2411,7 +2411,7 @@
       {
         "name": "hypopg/hypo_include",
         "status": "pass",
-        "duration": "33ms"
+        "duration": "32ms"
       },
       {
         "name": "hypopg/hypo_hash",
@@ -2420,9 +2420,8 @@
       },
       {
         "name": "hypopg/hypo_hide_index",
-        "status": "fail",
-        "duration": "93ms",
-        "fail_reason": "actual output does not match patched expected"
+        "status": "pass",
+        "duration": "88ms"
       },
       {
         "name": "index_advisor/disallow_semicolon",
@@ -2432,7 +2431,7 @@
       {
         "name": "index_advisor/integration",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "23ms"
       },
       {
         "name": "index_advisor/issue_1",
@@ -2442,7 +2441,7 @@
       {
         "name": "index_advisor/multi_index",
         "status": "pass",
-        "duration": "29ms"
+        "duration": "30ms"
       },
       {
         "name": "index_advisor/postgrest_query",
@@ -2462,14 +2461,14 @@
       {
         "name": "pg_cron/pg_cron-test",
         "status": "pass",
-        "duration": "95ms",
+        "duration": "92ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/pg_cron/pg_cron-test.patch"
       },
       {
         "name": "pg_graphql/aggregate",
         "status": "pass",
-        "duration": "63ms"
+        "duration": "62ms"
       },
       {
         "name": "pg_graphql/aggregate_directive",
@@ -2479,17 +2478,17 @@
       {
         "name": "pg_graphql/aliases",
         "status": "pass",
-        "duration": "36ms"
+        "duration": "34ms"
       },
       {
         "name": "pg_graphql/allow_camel_names",
         "status": "pass",
-        "duration": "37ms"
+        "duration": "36ms"
       },
       {
         "name": "pg_graphql/array_args_and_return_types",
         "status": "pass",
-        "duration": "854ms"
+        "duration": "845ms"
       },
       {
         "name": "pg_graphql/bigint_is_string",
@@ -2499,12 +2498,12 @@
       {
         "name": "pg_graphql/builtin_directives",
         "status": "pass",
-        "duration": "42ms"
+        "duration": "43ms"
       },
       {
         "name": "pg_graphql/comment_directive",
         "status": "pass",
-        "duration": "11ms"
+        "duration": "10ms"
       },
       {
         "name": "pg_graphql/comment_directive_description",
@@ -2514,7 +2513,7 @@
       {
         "name": "pg_graphql/compound_filters",
         "status": "pass",
-        "duration": "153ms"
+        "duration": "151ms"
       },
       {
         "name": "pg_graphql/empty_mutations",
@@ -2524,7 +2523,7 @@
       {
         "name": "pg_graphql/enum_mappings",
         "status": "pass",
-        "duration": "35ms"
+        "duration": "33ms"
       },
       {
         "name": "pg_graphql/extend_type_with_function",
@@ -2534,12 +2533,12 @@
       {
         "name": "pg_graphql/extend_type_with_function_relation",
         "status": "pass",
-        "duration": "83ms"
+        "duration": "80ms"
       },
       {
         "name": "pg_graphql/extend_type_with_generated_column",
         "status": "pass",
-        "duration": "28ms"
+        "duration": "27ms"
       },
       {
         "name": "pg_graphql/filter_by_node_id",
@@ -2549,7 +2548,7 @@
       {
         "name": "pg_graphql/fragment_on_mutation",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "26ms"
       },
       {
         "name": "pg_graphql/fragment_on_query",
@@ -2559,7 +2558,7 @@
       {
         "name": "pg_graphql/function_calls",
         "status": "pass",
-        "duration": "748ms"
+        "duration": "739ms"
       },
       {
         "name": "pg_graphql/function_calls_default_args",
@@ -2569,7 +2568,7 @@
       {
         "name": "pg_graphql/function_calls_unsupported",
         "status": "pass",
-        "duration": "161ms"
+        "duration": "159ms"
       },
       {
         "name": "pg_graphql/function_return_row_is_selectable",
@@ -2579,37 +2578,37 @@
       {
         "name": "pg_graphql/function_return_view_has_pkey",
         "status": "pass",
-        "duration": "42ms"
+        "duration": "40ms"
       },
       {
         "name": "pg_graphql/inflection_fields",
         "status": "pass",
-        "duration": "71ms"
+        "duration": "69ms"
       },
       {
         "name": "pg_graphql/inflection_function",
         "status": "pass",
-        "duration": "70ms"
+        "duration": "68ms"
       },
       {
         "name": "pg_graphql/inflection_relationships",
         "status": "pass",
-        "duration": "106ms"
+        "duration": "103ms"
       },
       {
         "name": "pg_graphql/inflection_types",
         "status": "pass",
-        "duration": "69ms"
+        "duration": "67ms"
       },
       {
         "name": "pg_graphql/introspection",
         "status": "pass",
-        "duration": "164ms"
+        "duration": "162ms"
       },
       {
         "name": "pg_graphql/issue_163",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "24ms"
       },
       {
         "name": "pg_graphql/issue_170",
@@ -2619,7 +2618,7 @@
       {
         "name": "pg_graphql/issue_225",
         "status": "pass",
-        "duration": "29ms"
+        "duration": "28ms"
       },
       {
         "name": "pg_graphql/issue_237_field_merging",
@@ -2629,22 +2628,22 @@
       {
         "name": "pg_graphql/issue_237_field_merging_mismatched",
         "status": "pass",
-        "duration": "49ms"
+        "duration": "47ms"
       },
       {
         "name": "pg_graphql/issue_300",
         "status": "pass",
-        "duration": "33ms"
+        "duration": "30ms"
       },
       {
         "name": "pg_graphql/issue_306",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "31ms"
       },
       {
         "name": "pg_graphql/issue_312",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "26ms"
       },
       {
         "name": "pg_graphql/issue_334_ambiguous_function",
@@ -2664,37 +2663,37 @@
       {
         "name": "pg_graphql/issue_339_function_return_table",
         "status": "pass",
-        "duration": "28ms"
+        "duration": "27ms"
       },
       {
         "name": "pg_graphql/issue_353_too_many_fields",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "30ms"
       },
       {
         "name": "pg_graphql/issue_370_citext_as_string",
         "status": "pass",
-        "duration": "34ms"
+        "duration": "35ms"
       },
       {
         "name": "pg_graphql/issue_373",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "26ms"
       },
       {
         "name": "pg_graphql/issue_377_enum_search_path",
         "status": "pass",
-        "duration": "44ms"
+        "duration": "42ms"
       },
       {
         "name": "pg_graphql/issue_409_fkey_rls_nullability",
         "status": "pass",
-        "duration": "61ms"
+        "duration": "56ms"
       },
       {
         "name": "pg_graphql/issue_444",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "23ms"
       },
       {
         "name": "pg_graphql/issue_463",
@@ -2704,17 +2703,17 @@
       {
         "name": "pg_graphql/issue_511",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "30ms"
       },
       {
         "name": "pg_graphql/issue_533",
         "status": "pass",
-        "duration": "60ms"
+        "duration": "57ms"
       },
       {
         "name": "pg_graphql/issue_542_partial_unique",
         "status": "pass",
-        "duration": "44ms"
+        "duration": "41ms"
       },
       {
         "name": "pg_graphql/issue_551_too_many_fields",
@@ -2724,22 +2723,22 @@
       {
         "name": "pg_graphql/issue_557_1_to_1_nullability",
         "status": "pass",
-        "duration": "32ms"
+        "duration": "30ms"
       },
       {
         "name": "pg_graphql/issue_581_missing_desc_on_schema",
         "status": "pass",
-        "duration": "29ms"
+        "duration": "28ms"
       },
       {
         "name": "pg_graphql/issue_fragment_spread_cycles",
         "status": "pass",
-        "duration": "111ms"
+        "duration": "105ms"
       },
       {
         "name": "pg_graphql/json_is_stringified",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "30ms"
       },
       {
         "name": "pg_graphql/max_page_size",
@@ -2754,7 +2753,7 @@
       {
         "name": "pg_graphql/multi_column_primary_key",
         "status": "pass",
-        "duration": "36ms"
+        "duration": "35ms"
       },
       {
         "name": "pg_graphql/multiple_mutations",
@@ -2769,7 +2768,7 @@
       {
         "name": "pg_graphql/mutation_delete",
         "status": "pass",
-        "duration": "37ms"
+        "duration": "40ms"
       },
       {
         "name": "pg_graphql/mutation_delete_variable",
@@ -2789,7 +2788,7 @@
       {
         "name": "pg_graphql/null_argument",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "24ms"
       },
       {
         "name": "pg_graphql/omit_exotic_types",
@@ -2809,17 +2808,17 @@
       {
         "name": "pg_graphql/override_enum_name",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "23ms"
       },
       {
         "name": "pg_graphql/override_field_name",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "24ms"
       },
       {
         "name": "pg_graphql/override_func_field_name",
         "status": "pass",
-        "duration": "28ms"
+        "duration": "26ms"
       },
       {
         "name": "pg_graphql/override_relationship_field_name",
@@ -2829,72 +2828,72 @@
       {
         "name": "pg_graphql/override_type_name",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "26ms"
       },
       {
         "name": "pg_graphql/page_info",
         "status": "pass",
-        "duration": "44ms"
+        "duration": "43ms"
       },
       {
         "name": "pg_graphql/permissions_connection_column",
         "status": "pass",
-        "duration": "47ms"
+        "duration": "44ms"
       },
       {
         "name": "pg_graphql/permissions_functions",
         "status": "pass",
-        "duration": "48ms"
+        "duration": "46ms"
       },
       {
         "name": "pg_graphql/permissions_node_column",
         "status": "pass",
-        "duration": "48ms"
+        "duration": "47ms"
       },
       {
         "name": "pg_graphql/permissions_table_level",
         "status": "pass",
-        "duration": "97ms"
+        "duration": "93ms"
       },
       {
         "name": "pg_graphql/permissions_types",
         "status": "pass",
-        "duration": "59ms"
+        "duration": "55ms"
       },
       {
         "name": "pg_graphql/primary_key_is_required",
         "status": "pass",
-        "duration": "41ms"
+        "duration": "40ms"
       },
       {
         "name": "pg_graphql/primary_key_queries",
         "status": "pass",
-        "duration": "174ms"
+        "duration": "170ms"
       },
       {
         "name": "pg_graphql/relationship_one_to_one",
         "status": "pass",
-        "duration": "32ms"
+        "duration": "31ms"
       },
       {
         "name": "pg_graphql/resolve___schema",
         "status": "pass",
-        "duration": "33ms"
+        "duration": "31ms"
       },
       {
         "name": "pg_graphql/resolve___type",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "26ms"
       },
       {
         "name": "pg_graphql/resolve___typename",
         "status": "pass",
-        "duration": "63ms"
+        "duration": "60ms"
       },
       {
         "name": "pg_graphql/resolve_array_type",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "28ms"
       },
       {
         "name": "pg_graphql/resolve_connection_filter",
@@ -2904,7 +2903,7 @@
       {
         "name": "pg_graphql/resolve_connection_named",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "25ms"
       },
       {
         "name": "pg_graphql/resolve_connection_order_by",
@@ -2914,12 +2913,12 @@
       {
         "name": "pg_graphql/resolve_connection_pagination_args",
         "status": "pass",
-        "duration": "65ms"
+        "duration": "63ms"
       },
       {
         "name": "pg_graphql/resolve_connection_to_conn",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "31ms"
       },
       {
         "name": "pg_graphql/resolve_connection_to_node",
@@ -2934,12 +2933,12 @@
       {
         "name": "pg_graphql/resolve_error_connection_edge_node_no_field",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "23ms"
       },
       {
         "name": "pg_graphql/resolve_error_connection_no_field",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "23ms"
       },
       {
         "name": "pg_graphql/resolve_error_from_parser",
@@ -2954,17 +2953,17 @@
       {
         "name": "pg_graphql/resolve_error_node_no_field",
         "status": "pass",
-        "duration": "26ms"
+        "duration": "25ms"
       },
       {
         "name": "pg_graphql/resolve_error_query_no_field",
         "status": "pass",
-        "duration": "22ms"
+        "duration": "21ms"
       },
       {
         "name": "pg_graphql/resolve_fragment",
         "status": "pass",
-        "duration": "26ms"
+        "duration": "25ms"
       },
       {
         "name": "pg_graphql/resolve_graphiql_schema",
@@ -2974,7 +2973,7 @@
       {
         "name": "pg_graphql/resolve_one",
         "status": "pass",
-        "duration": "52ms"
+        "duration": "50ms"
       },
       {
         "name": "pg_graphql/roundtrip_types",
@@ -2984,57 +2983,57 @@
       {
         "name": "pg_graphql/row_level_security",
         "status": "pass",
-        "duration": "32ms"
+        "duration": "31ms"
       },
       {
         "name": "pg_graphql/sqli_connection",
         "status": "pass",
-        "duration": "56ms"
+        "duration": "53ms"
       },
       {
         "name": "pg_graphql/string_filters",
         "status": "pass",
-        "duration": "40ms"
+        "duration": "39ms"
       },
       {
         "name": "pg_graphql/test_error_anon_and_named_operations",
         "status": "pass",
-        "duration": "26ms"
+        "duration": "24ms"
       },
       {
         "name": "pg_graphql/test_error_invalid_offset",
         "status": "pass",
-        "duration": "41ms"
+        "duration": "40ms"
       },
       {
         "name": "pg_graphql/test_error_multiple_anon_operations",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "23ms"
       },
       {
         "name": "pg_graphql/test_error_mutation_transpilation",
         "status": "pass",
-        "duration": "26ms"
+        "duration": "24ms"
       },
       {
         "name": "pg_graphql/test_error_operation_name_not_found",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "24ms"
       },
       {
         "name": "pg_graphql/test_error_operation_names_not_unique",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "23ms"
       },
       {
         "name": "pg_graphql/test_error_query_transpilation",
         "status": "pass",
-        "duration": "28ms"
+        "duration": "27ms"
       },
       {
         "name": "pg_graphql/test_error_subscription",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "24ms"
       },
       {
         "name": "pg_graphql/test_query__type",
@@ -3044,12 +3043,12 @@
       {
         "name": "pg_graphql/total_count",
         "status": "pass",
-        "duration": "41ms"
+        "duration": "40ms"
       },
       {
         "name": "pg_graphql/type_bigfloat",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "30ms"
       },
       {
         "name": "pg_graphql/type_modifier_max_length",
@@ -3064,12 +3063,12 @@
       {
         "name": "pg_graphql/variable_default",
         "status": "pass",
-        "duration": "29ms"
+        "duration": "28ms"
       },
       {
         "name": "pg_graphql/views_integration",
         "status": "pass",
-        "duration": "99ms"
+        "duration": "98ms"
       },
       {
         "name": "pg_jsonschema/pg_jsonschema",
@@ -3079,7 +3078,7 @@
       {
         "name": "pg_net/pg_net",
         "status": "pass",
-        "duration": "973ms"
+        "duration": "118ms"
       },
       {
         "name": "pg_partman/test-dump-definition",
@@ -3089,7 +3088,7 @@
       {
         "name": "pg_partman/test-id-1-bigint-list",
         "status": "pass",
-        "duration": "270ms"
+        "duration": "269ms"
       },
       {
         "name": "pg_partman/test-id-1-int-list",
@@ -3099,57 +3098,57 @@
       {
         "name": "pg_partman/test-id-10-offset-5",
         "status": "pass",
-        "duration": "238ms"
+        "duration": "239ms"
       },
       {
         "name": "pg_partman/test-id-10",
         "status": "pass",
-        "duration": "458ms"
+        "duration": "466ms"
       },
       {
         "name": "pg_partman/test-id-gap-fill",
         "status": "pass",
-        "duration": "190ms"
+        "duration": "197ms"
       },
       {
         "name": "pg_partman/test-id-numeric",
         "status": "pass",
-        "duration": "211ms"
+        "duration": "210ms"
       },
       {
         "name": "pg_partman/test-id-time-subpart-custom-start",
         "status": "pass",
-        "duration": "1568ms"
+        "duration": "1564ms"
       },
       {
         "name": "pg_partman/test-text-gap-fill",
         "status": "pass",
-        "duration": "294ms"
+        "duration": "292ms"
       },
       {
         "name": "pg_partman/test-text-time-daily",
         "status": "pass",
-        "duration": "788ms"
+        "duration": "785ms"
       },
       {
         "name": "pg_partman/test-text-time-subpart-custom-start",
         "status": "pass",
-        "duration": "1337ms"
+        "duration": "1330ms"
       },
       {
         "name": "pg_partman/test-text-time-subpart-native",
         "status": "pass",
-        "duration": "1463ms"
+        "duration": "1473ms"
       },
       {
         "name": "pg_partman/test-time-100years",
         "status": "pass",
-        "duration": "495ms"
+        "duration": "497ms"
       },
       {
         "name": "pg_partman/test-time-daily-generated",
         "status": "pass",
-        "duration": "309ms"
+        "duration": "311ms"
       },
       {
         "name": "pg_partman/test-time-daily",
@@ -3159,32 +3158,32 @@
       {
         "name": "pg_partman/test-time-epoch-id-subpart-native",
         "status": "pass",
-        "duration": "1521ms"
+        "duration": "1537ms"
       },
       {
         "name": "pg_partman/test-time-epoch-milliseconds-weekly",
         "status": "pass",
-        "duration": "318ms"
+        "duration": "315ms"
       },
       {
         "name": "pg_partman/test-time-epoch-weekly",
         "status": "pass",
-        "duration": "275ms"
+        "duration": "284ms"
       },
       {
         "name": "pg_partman/test-time-gap-fill",
         "status": "pass",
-        "duration": "285ms"
+        "duration": "291ms"
       },
       {
         "name": "pg_partman/test-time-hourly-trunc",
         "status": "pass",
-        "duration": "405ms"
+        "duration": "406ms"
       },
       {
         "name": "pg_partman/test-time-infinite-no-data",
         "status": "pass",
-        "duration": "96ms"
+        "duration": "97ms"
       },
       {
         "name": "pg_partman/test-time-maintenance-order",
@@ -3194,62 +3193,62 @@
       {
         "name": "pg_partman/test-time-mixed-case",
         "status": "pass",
-        "duration": "735ms"
+        "duration": "736ms"
       },
       {
         "name": "pg_partman/test-time-monthly-infinity",
         "status": "pass",
-        "duration": "125ms"
+        "duration": "115ms"
       },
       {
         "name": "pg_partman/test-time-monthly",
         "status": "pass",
-        "duration": "457ms"
+        "duration": "473ms"
       },
       {
         "name": "pg_partman/test-time-replica-identity-full",
         "status": "pass",
-        "duration": "162ms"
+        "duration": "160ms"
       },
       {
         "name": "pg_partman/test-time-replica-identity-using-index",
         "status": "pass",
-        "duration": "169ms"
+        "duration": "177ms"
       },
       {
         "name": "pg_partman/test-uuid-daily",
         "status": "pass",
-        "duration": "792ms"
+        "duration": "800ms"
       },
       {
         "name": "pg_partman/test-uuid-gap-fill",
         "status": "pass",
-        "duration": "309ms"
+        "duration": "310ms"
       },
       {
         "name": "pg_partman/test-uuid-time-subpart-custom-start",
         "status": "pass",
-        "duration": "1340ms"
+        "duration": "1357ms"
       },
       {
         "name": "pg_partman/test-uuid-time-subpart-text-time",
         "status": "pass",
-        "duration": "1460ms"
+        "duration": "1471ms"
       },
       {
         "name": "pg_partman/test_no_search_path/test-time-daily_nosearchpath",
         "status": "pass",
-        "duration": "712ms"
+        "duration": "718ms"
       },
       {
         "name": "pg_partman/test_pg17plus/test-id-10-source-generated-override",
         "status": "pass",
-        "duration": "92ms"
+        "duration": "94ms"
       },
       {
         "name": "pg_partman/test_pg17plus/test-id-10-source-generated",
         "status": "pass",
-        "duration": "197ms"
+        "duration": "199ms"
       },
       {
         "name": "pgaudit/load",
@@ -3259,97 +3258,97 @@
       {
         "name": "pgjwt/test",
         "status": "pass",
-        "duration": "122ms"
+        "duration": "116ms"
       },
       {
         "name": "pgmq/base",
         "status": "pass",
-        "duration": "21156ms"
+        "duration": "21115ms"
       },
       {
         "name": "pgmq/fifo_per_group_tests",
         "status": "pass",
-        "duration": "54ms"
+        "duration": "51ms"
       },
       {
         "name": "pgmq/fifo_rr_tests",
         "status": "pass",
-        "duration": "116ms"
+        "duration": "122ms"
       },
       {
         "name": "pgmq/fifo_tests",
         "status": "pass",
-        "duration": "2284ms"
+        "duration": "2267ms"
       },
       {
         "name": "pgmq/topic_tests",
         "status": "pass",
-        "duration": "3347ms"
+        "duration": "3349ms"
       },
       {
         "name": "pgsodium/test",
         "status": "pass",
-        "duration": "3163ms"
+        "duration": "3227ms"
       },
       {
         "name": "pgtap/aretap",
         "status": "pass",
-        "duration": "603ms"
+        "duration": "594ms"
       },
       {
         "name": "pgtap/check",
         "status": "pass",
-        "duration": "64ms"
+        "duration": "67ms"
       },
       {
         "name": "pgtap/cmpok",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "46ms"
       },
       {
         "name": "pgtap/coltap",
         "status": "pass",
-        "duration": "251ms"
+        "duration": "258ms"
       },
       {
         "name": "pgtap/do_tap",
         "status": "pass",
-        "duration": "48ms"
+        "duration": "49ms"
       },
       {
         "name": "pgtap/enumtap",
         "status": "pass",
-        "duration": "115ms"
+        "duration": "117ms"
       },
       {
         "name": "pgtap/extension",
         "status": "pass",
-        "duration": "73ms"
+        "duration": "70ms"
       },
       {
         "name": "pgtap/fktap",
         "status": "pass",
-        "duration": "227ms"
+        "duration": "237ms"
       },
       {
         "name": "pgtap/functap",
         "status": "pass",
-        "duration": "1153ms"
+        "duration": "1175ms"
       },
       {
         "name": "pgtap/hastap",
         "status": "pass",
-        "duration": "934ms"
+        "duration": "954ms"
       },
       {
         "name": "pgtap/index",
         "status": "pass",
-        "duration": "303ms"
+        "duration": "317ms"
       },
       {
         "name": "pgtap/inheritance",
         "status": "pass",
-        "duration": "394ms"
+        "duration": "406ms"
       },
       {
         "name": "pgtap/istap",
@@ -3359,52 +3358,52 @@
       {
         "name": "pgtap/matching",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "42ms"
       },
       {
         "name": "pgtap/moretap",
         "status": "pass",
-        "duration": "82ms"
+        "duration": "84ms"
       },
       {
         "name": "pgtap/ownership",
         "status": "pass",
-        "duration": "366ms"
+        "duration": "372ms"
       },
       {
         "name": "pgtap/partitions",
         "status": "pass",
-        "duration": "118ms"
+        "duration": "121ms"
       },
       {
         "name": "pgtap/pg73",
         "status": "pass",
-        "duration": "75ms"
+        "duration": "77ms"
       },
       {
         "name": "pgtap/pktap",
         "status": "pass",
-        "duration": "111ms"
+        "duration": "116ms"
       },
       {
         "name": "pgtap/policy",
         "status": "pass",
-        "duration": "181ms"
+        "duration": "184ms"
       },
       {
         "name": "pgtap/proctap",
         "status": "pass",
-        "duration": "178ms"
+        "duration": "187ms"
       },
       {
         "name": "pgtap/roletap",
         "status": "pass",
-        "duration": "52ms"
+        "duration": "49ms"
       },
       {
         "name": "pgtap/ruletap",
         "status": "pass",
-        "duration": "131ms"
+        "duration": "134ms"
       },
       {
         "name": "pgtap/runjusttests",
@@ -3419,24 +3418,24 @@
       {
         "name": "pgtap/runtests",
         "status": "pass",
-        "duration": "73ms"
+        "duration": "75ms"
       },
       {
         "name": "pgtap/throwtap",
         "status": "pass",
-        "duration": "94ms",
+        "duration": "95ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/pgtap/throwtap.patch"
       },
       {
         "name": "pgtap/todotap",
         "status": "pass",
-        "duration": "47ms"
+        "duration": "52ms"
       },
       {
         "name": "pgtap/trigger",
         "status": "pass",
-        "duration": "97ms"
+        "duration": "93ms"
       },
       {
         "name": "pgtap/unique",
@@ -3451,26 +3450,26 @@
       {
         "name": "pgtap/util",
         "status": "pass",
-        "duration": "40ms"
+        "duration": "39ms"
       },
       {
         "name": "plpgsql_check/plpgsql_check_passive",
         "status": "pass",
-        "duration": "76ms",
+        "duration": "68ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/plpgsql_check/plpgsql_check_passive.patch"
       },
       {
         "name": "plpgsql_check/plpgsql_check_active",
         "status": "pass",
-        "duration": "812ms",
+        "duration": "859ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/plpgsql_check/plpgsql_check_active.patch"
       },
       {
         "name": "plpgsql_check/plpgsql_check_active-17",
         "status": "pass",
-        "duration": "38ms",
+        "duration": "44ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/plpgsql_check/plpgsql_check_active-17.patch"
       },
@@ -3482,14 +3481,14 @@
       {
         "name": "plpgsql_check/plpgsql_check_profiler",
         "status": "pass",
-        "duration": "95ms",
+        "duration": "93ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/plpgsql_check/plpgsql_check_profiler.patch"
       },
       {
         "name": "postgis/regress/core/affine",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "50ms"
       },
       {
         "name": "postgis/regress/core/bestsrid",
@@ -3508,7 +3507,7 @@
       {
         "name": "postgis/regress/core/boundary",
         "status": "pass",
-        "duration": "20ms"
+        "duration": "21ms"
       },
       {
         "name": "postgis/regress/core/chaikin",
@@ -3543,7 +3542,7 @@
       {
         "name": "postgis/regress/core/dumppoints",
         "status": "pass",
-        "duration": "27ms"
+        "duration": "21ms"
       },
       {
         "name": "postgis/regress/core/dumpsegments",
@@ -3560,17 +3559,17 @@
       {
         "name": "postgis/regress/core/estimatedextent",
         "status": "pass",
-        "duration": "113ms"
+        "duration": "117ms"
       },
       {
         "name": "postgis/regress/core/forcecurve",
         "status": "pass",
-        "duration": "16ms"
+        "duration": "15ms"
       },
       {
         "name": "postgis/regress/core/flatgeobuf",
         "status": "pass",
-        "duration": "54ms"
+        "duration": "55ms"
       },
       {
         "name": "postgis/regress/core/frechet",
@@ -3585,7 +3584,7 @@
       {
         "name": "postgis/regress/core/geography",
         "status": "pass",
-        "duration": "58ms"
+        "duration": "57ms"
       },
       {
         "name": "postgis/regress/core/geography_centroid",
@@ -3595,17 +3594,17 @@
       {
         "name": "postgis/regress/core/geography_covers",
         "status": "pass",
-        "duration": "19ms"
+        "duration": "20ms"
       },
       {
         "name": "postgis/regress/core/geometric_median",
         "status": "pass",
-        "duration": "16ms"
+        "duration": "17ms"
       },
       {
         "name": "postgis/regress/core/geos_noop",
         "status": "pass",
-        "duration": "11ms"
+        "duration": "10ms"
       },
       {
         "name": "postgis/regress/core/geos38",
@@ -3615,12 +3614,12 @@
       {
         "name": "postgis/regress/core/hausdorff",
         "status": "pass",
-        "duration": "17ms"
+        "duration": "14ms"
       },
       {
         "name": "postgis/regress/core/in_flatgeobuf",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "15ms"
       },
       {
         "name": "postgis/regress/core/in_geohash",
@@ -3630,12 +3629,12 @@
       {
         "name": "postgis/regress/core/in_gml",
         "status": "pass",
-        "duration": "304ms"
+        "duration": "313ms"
       },
       {
         "name": "postgis/regress/core/in_kml",
         "status": "pass",
-        "duration": "67ms"
+        "duration": "69ms"
       },
       {
         "name": "postgis/regress/core/in_marc21",
@@ -3655,7 +3654,7 @@
       {
         "name": "postgis/regress/core/iscollection",
         "status": "pass",
-        "duration": "17ms"
+        "duration": "18ms"
       },
       {
         "name": "postgis/regress/core/legacy",
@@ -3672,12 +3671,12 @@
       {
         "name": "postgis/regress/core/lwgeom_regress",
         "status": "pass",
-        "duration": "61ms"
+        "duration": "62ms"
       },
       {
         "name": "postgis/regress/core/measures",
         "status": "pass",
-        "duration": "68ms"
+        "duration": "69ms"
       },
       {
         "name": "postgis/regress/core/minimum_bounding_circle",
@@ -3692,12 +3691,12 @@
       {
         "name": "postgis/regress/core/operators",
         "status": "pass",
-        "duration": "59ms"
+        "duration": "58ms"
       },
       {
         "name": "postgis/regress/core/orientation",
         "status": "pass",
-        "duration": "28ms"
+        "duration": "29ms"
       },
       {
         "name": "postgis/regress/core/out_flatgeobuf",
@@ -3727,7 +3726,7 @@
       {
         "name": "postgis/regress/core/polyhedralsurface",
         "status": "pass",
-        "duration": "22ms"
+        "duration": "25ms"
       },
       {
         "name": "postgis/regress/core/postgis_type_name",
@@ -3737,7 +3736,7 @@
       {
         "name": "postgis/regress/core/quantize_coordinates",
         "status": "pass",
-        "duration": "17ms"
+        "duration": "16ms"
       },
       {
         "name": "postgis/regress/core/regress",
@@ -3778,17 +3777,17 @@
       {
         "name": "postgis/regress/core/regress_management",
         "status": "pass",
-        "duration": "20ms"
+        "duration": "21ms"
       },
       {
         "name": "postgis/regress/core/regress_selectivity",
         "status": "pass",
-        "duration": "41ms"
+        "duration": "42ms"
       },
       {
         "name": "postgis/regress/core/regress_lrs",
         "status": "pass",
-        "duration": "37ms"
+        "duration": "38ms"
       },
       {
         "name": "postgis/regress/core/regress_ogc",
@@ -3818,27 +3817,27 @@
       {
         "name": "postgis/regress/core/regress_proj_cache_overflow",
         "status": "pass",
-        "duration": "34ms"
+        "duration": "35ms"
       },
       {
         "name": "postgis/regress/core/regress_proj_4890",
         "status": "pass",
-        "duration": "17ms"
+        "duration": "16ms"
       },
       {
         "name": "postgis/regress/core/regress_proj_pipeline",
         "status": "pass",
-        "duration": "191ms"
+        "duration": "194ms"
       },
       {
         "name": "postgis/regress/core/relate",
         "status": "pass",
-        "duration": "312ms"
+        "duration": "318ms"
       },
       {
         "name": "postgis/regress/core/remove_irrelevant_points_for_view",
         "status": "pass",
-        "duration": "15ms"
+        "duration": "14ms"
       },
       {
         "name": "postgis/regress/core/remove_repeated_points",
@@ -3858,22 +3857,22 @@
       {
         "name": "postgis/regress/core/reverse",
         "status": "pass",
-        "duration": "36ms"
+        "duration": "37ms"
       },
       {
         "name": "postgis/regress/core/scroll",
         "status": "pass",
-        "duration": "16ms"
+        "duration": "15ms"
       },
       {
         "name": "postgis/regress/core/setpoint",
         "status": "pass",
-        "duration": "23ms"
+        "duration": "18ms"
       },
       {
         "name": "postgis/regress/core/simplify",
         "status": "pass",
-        "duration": "19ms"
+        "duration": "20ms"
       },
       {
         "name": "postgis/regress/core/simplifyvw",
@@ -3893,7 +3892,7 @@
       {
         "name": "postgis/regress/core/split",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "31ms"
       },
       {
         "name": "postgis/regress/core/sql-mm-serialize",
@@ -3903,27 +3902,27 @@
       {
         "name": "postgis/regress/core/sql-mm-circularstring",
         "status": "pass",
-        "duration": "59ms"
+        "duration": "63ms"
       },
       {
         "name": "postgis/regress/core/sql-mm-compoundcurve",
         "status": "pass",
-        "duration": "72ms"
+        "duration": "70ms"
       },
       {
         "name": "postgis/regress/core/sql-mm-curvepoly",
         "status": "pass",
-        "duration": "74ms"
+        "duration": "77ms"
       },
       {
         "name": "postgis/regress/core/sql-mm-general",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "23ms"
       },
       {
         "name": "postgis/regress/core/sql-mm-multicurve",
         "status": "pass",
-        "duration": "57ms"
+        "duration": "59ms"
       },
       {
         "name": "postgis/regress/core/sql-mm-multisurface",
@@ -3938,7 +3937,7 @@
       {
         "name": "postgis/regress/core/summary",
         "status": "pass",
-        "duration": "16ms"
+        "duration": "18ms"
       },
       {
         "name": "postgis/regress/core/temporal",
@@ -3962,7 +3961,7 @@
       {
         "name": "postgis/regress/core/twkb",
         "status": "pass",
-        "duration": "22ms"
+        "duration": "24ms"
       },
       {
         "name": "postgis/regress/core/typmod",
@@ -3974,17 +3973,17 @@
       {
         "name": "postgis/regress/core/wkb",
         "status": "pass",
-        "duration": "78ms"
+        "duration": "82ms"
       },
       {
         "name": "postgis/regress/core/wkt",
         "status": "pass",
-        "duration": "73ms"
+        "duration": "75ms"
       },
       {
         "name": "postgis/regress/core/wmsservers",
         "status": "pass",
-        "duration": "54ms"
+        "duration": "55ms"
       },
       {
         "name": "postgis/regress/core/offsetcurve",
@@ -4009,7 +4008,7 @@
       {
         "name": "postgis/regress/core/snap",
         "status": "pass",
-        "duration": "14ms"
+        "duration": "13ms"
       },
       {
         "name": "postgis/regress/core/node",
@@ -4031,7 +4030,7 @@
       {
         "name": "postgis/regress/core/clean",
         "status": "pass",
-        "duration": "34ms"
+        "duration": "33ms"
       },
       {
         "name": "postgis/regress/core/delaunaytriangles",
@@ -4041,12 +4040,12 @@
       {
         "name": "postgis/regress/core/clipbybox2d",
         "status": "pass",
-        "duration": "20ms"
+        "duration": "19ms"
       },
       {
         "name": "postgis/regress/core/subdivide",
         "status": "pass",
-        "duration": "1808ms"
+        "duration": "1818ms"
       },
       {
         "name": "postgis/regress/core/voronoi",
@@ -4109,7 +4108,7 @@
       {
         "name": "postgis/regress/core/geos39",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "25ms"
       },
       {
         "name": "postgis/regress/core/fixedoverlay",
@@ -4134,17 +4133,17 @@
       {
         "name": "postgis/regress/core/interrupt",
         "status": "pass",
-        "duration": "124ms"
+        "duration": "123ms"
       },
       {
         "name": "postgis/regress/core/interrupt_relate",
         "status": "pass",
-        "duration": "937ms"
+        "duration": "931ms"
       },
       {
         "name": "postgis/regress/core/interrupt_buffer",
         "status": "pass",
-        "duration": "185ms"
+        "duration": "190ms"
       },
       {
         "name": "postgis/regress/core/in_geojson",
@@ -4177,12 +4176,12 @@
       {
         "name": "postgis/regress/core/mvt",
         "status": "pass",
-        "duration": "164ms"
+        "duration": "170ms"
       },
       {
         "name": "postgis/regress/core/mvt_jsonb",
         "status": "pass",
-        "duration": "13ms"
+        "duration": "14ms"
       },
       {
         "name": "postgis/regress/core/geobuf",
@@ -4192,22 +4191,22 @@
       {
         "name": "postgis_topology/topology/test/regress/addedge",
         "status": "pass",
-        "duration": "106ms"
+        "duration": "88ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/addface2.5d",
         "status": "pass",
-        "duration": "48ms"
+        "duration": "47ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/addface",
         "status": "pass",
-        "duration": "296ms"
+        "duration": "321ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/addnode",
         "status": "pass",
-        "duration": "65ms"
+        "duration": "66ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/addtopogeometrycolumn",
@@ -4219,12 +4218,12 @@
       {
         "name": "postgis_topology/topology/test/regress/cleartopogeom",
         "status": "pass",
-        "duration": "99ms"
+        "duration": "100ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/copytopology",
         "status": "pass",
-        "duration": "207ms"
+        "duration": "205ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/createtopogeom",
@@ -4234,12 +4233,12 @@
       {
         "name": "postgis_topology/topology/test/regress/createtopology",
         "status": "pass",
-        "duration": "154ms"
+        "duration": "158ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/droptopogeometrycolumn",
         "status": "pass",
-        "duration": "58ms"
+        "duration": "60ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/droptopology",
@@ -4249,7 +4248,7 @@
       {
         "name": "postgis_topology/topology/test/regress/findlayer",
         "status": "pass",
-        "duration": "36ms"
+        "duration": "35ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/findtopology",
@@ -4264,22 +4263,22 @@
       {
         "name": "postgis_topology/topology/test/regress/getedgebypoint",
         "status": "pass",
-        "duration": "51ms"
+        "duration": "50ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/getfacebypoint",
         "status": "pass",
-        "duration": "70ms"
+        "duration": "72ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/getfacecontainingpoint",
         "status": "pass",
-        "duration": "149ms"
+        "duration": "146ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/getnodebypoint",
         "status": "pass",
-        "duration": "50ms"
+        "duration": "49ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/getnodeedges",
@@ -4289,17 +4288,17 @@
       {
         "name": "postgis_topology/topology/test/regress/getringedges",
         "status": "pass",
-        "duration": "87ms"
+        "duration": "70ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/gettopogeomelements",
         "status": "pass",
-        "duration": "92ms"
+        "duration": "116ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/gettopogeomelements_large",
         "status": "pass",
-        "duration": "102ms"
+        "duration": "104ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/gml",
@@ -4309,52 +4308,52 @@
       {
         "name": "postgis_topology/topology/test/regress/layertrigger",
         "status": "pass",
-        "duration": "58ms"
+        "duration": "63ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/legacy_invalid",
         "status": "pass",
-        "duration": "241ms"
+        "duration": "245ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/legacy_predicate",
         "status": "pass",
-        "duration": "233ms"
+        "duration": "237ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/legacy_query",
         "status": "pass",
-        "duration": "140ms"
+        "duration": "143ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/legacy_validate",
         "status": "pass",
-        "duration": "92ms"
+        "duration": "99ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/maketopologyprecise",
         "status": "pass",
-        "duration": "39ms"
+        "duration": "40ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/polygonize",
         "status": "pass",
-        "duration": "81ms"
+        "duration": "84ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/populate_topology_layer",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "38ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/removeunusedprimitives",
         "status": "pass",
-        "duration": "292ms"
+        "duration": "296ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/renametopogeometrycolumn",
         "status": "pass",
-        "duration": "24ms"
+        "duration": "23ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/renametopology",
@@ -4369,32 +4368,32 @@
       {
         "name": "postgis_topology/topology/test/regress/sqlmm",
         "status": "pass",
-        "duration": "73ms"
+        "duration": "72ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_addedgemodface",
         "status": "pass",
-        "duration": "237ms"
+        "duration": "241ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_addedgenewfaces",
         "status": "pass",
-        "duration": "225ms"
+        "duration": "232ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_addisoedge",
         "status": "pass",
-        "duration": "51ms"
+        "duration": "53ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_addisonode",
         "status": "pass",
-        "duration": "84ms"
+        "duration": "87ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_changeedgegeom",
         "status": "pass",
-        "duration": "157ms"
+        "duration": "158ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_createtopogeo",
@@ -4406,37 +4405,37 @@
       {
         "name": "postgis_topology/topology/test/regress/st_getfaceedges",
         "status": "pass",
-        "duration": "124ms"
+        "duration": "125ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_getfacegeometry",
         "status": "pass",
-        "duration": "42ms"
+        "duration": "49ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_modedgeheal",
         "status": "pass",
-        "duration": "267ms"
+        "duration": "270ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_modedgesplit",
         "status": "pass",
-        "duration": "157ms"
+        "duration": "160ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_moveisonode",
         "status": "pass",
-        "duration": "64ms"
+        "duration": "66ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_newedgeheal",
         "status": "pass",
-        "duration": "251ms"
+        "duration": "254ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_newedgessplit",
         "status": "pass",
-        "duration": "228ms"
+        "duration": "231ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_remedgemodface",
@@ -4460,12 +4459,12 @@
       {
         "name": "postgis_topology/topology/test/regress/st_removeisonode",
         "status": "pass",
-        "duration": "88ms"
+        "duration": "81ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/st_simplify",
         "status": "pass",
-        "duration": "69ms"
+        "duration": "70ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topo2.5d",
@@ -4480,12 +4479,12 @@
       {
         "name": "postgis_topology/topology/test/regress/topoelement_cast",
         "status": "pass",
-        "duration": "48ms"
+        "duration": "47ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topoelement",
         "status": "pass",
-        "duration": "15ms"
+        "duration": "14ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topogeo_addlinestring_robust",
@@ -4497,7 +4496,7 @@
       {
         "name": "postgis_topology/topology/test/regress/topogeo_addlinestring",
         "status": "pass",
-        "duration": "784ms"
+        "duration": "778ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topogeo_addpoint_merge_edges",
@@ -4509,7 +4508,7 @@
       {
         "name": "postgis_topology/topology/test/regress/topogeo_addpoint",
         "status": "pass",
-        "duration": "195ms"
+        "duration": "200ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topogeo_addpolygon",
@@ -4521,32 +4520,32 @@
       {
         "name": "postgis_topology/topology/test/regress/topogeo_loadgeometry",
         "status": "pass",
-        "duration": "92ms"
+        "duration": "102ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topogeom_addtopogeom",
         "status": "pass",
-        "duration": "108ms"
+        "duration": "109ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topogeom_edit",
         "status": "pass",
-        "duration": "50ms"
+        "duration": "51ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topogeometry_srid",
         "status": "pass",
-        "duration": "150ms"
+        "duration": "153ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topogeometry_type",
         "status": "pass",
-        "duration": "160ms"
+        "duration": "161ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topojson",
         "status": "pass",
-        "duration": "217ms"
+        "duration": "214ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/topologysummary",
@@ -4556,72 +4555,72 @@
       {
         "name": "postgis_topology/topology/test/regress/totaltopologysize",
         "status": "pass",
-        "duration": "32ms"
+        "duration": "33ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/totopogeom",
         "status": "pass",
-        "duration": "381ms"
+        "duration": "386ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/upgradetopology",
         "status": "pass",
-        "duration": "116ms"
+        "duration": "118ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/validatetopologyprecision",
         "status": "pass",
-        "duration": "60ms"
+        "duration": "59ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/validatetopologyrelation",
         "status": "pass",
-        "duration": "147ms"
+        "duration": "136ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/validatetopologyrelation_large",
         "status": "pass",
-        "duration": "138ms"
+        "duration": "143ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/validatetopology",
         "status": "pass",
-        "duration": "350ms"
+        "duration": "359ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/validatetopology_large",
         "status": "pass",
-        "duration": "302ms"
+        "duration": "286ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/verifylargeids",
         "status": "pass",
-        "duration": "216ms"
+        "duration": "220ms"
       },
       {
         "name": "postgis_topology/topology/test/regress/fix_topogeometry_columns",
         "status": "pass",
-        "duration": "161ms"
+        "duration": "162ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/check_gdal",
         "status": "pass",
-        "duration": "123ms"
+        "duration": "130ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/loader/load_outdb",
         "status": "pass",
-        "duration": "68ms"
+        "duration": "69ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/check_raster_columns",
         "status": "pass",
-        "duration": "155ms"
+        "duration": "158ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/check_raster_overviews",
         "status": "pass",
-        "duration": "78ms"
+        "duration": "76ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_io",
@@ -4646,7 +4645,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_addband",
         "status": "pass",
-        "duration": "91ms"
+        "duration": "98ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_band",
@@ -4656,37 +4655,37 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_tile",
         "status": "pass",
-        "duration": "36ms"
+        "duration": "29ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_dimensions",
         "status": "pass",
-        "duration": "19ms"
+        "duration": "20ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_scale",
         "status": "pass",
-        "duration": "19ms"
+        "duration": "20ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_pixelsize",
         "status": "pass",
-        "duration": "19ms"
+        "duration": "21ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_upperleft",
         "status": "pass",
-        "duration": "19ms"
+        "duration": "20ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_rotation",
         "status": "pass",
-        "duration": "29ms"
+        "duration": "30ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_georeference",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "44ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_set_properties",
@@ -4706,7 +4705,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_metadata",
         "status": "pass",
-        "duration": "13ms"
+        "duration": "12ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_rastertoworldcoord",
@@ -4716,7 +4715,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_worldtorastercoord",
         "status": "pass",
-        "duration": "44ms"
+        "duration": "46ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_convexhull",
@@ -4726,7 +4725,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_envelope",
         "status": "pass",
-        "duration": "13ms"
+        "duration": "21ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_band_properties",
@@ -4736,32 +4735,32 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_set_band_properties",
         "status": "pass",
-        "duration": "18ms"
+        "duration": "17ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_pixelaspolygons",
         "status": "pass",
-        "duration": "23ms"
+        "duration": "24ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_pixelaspoints",
         "status": "pass",
-        "duration": "22ms"
+        "duration": "23ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_pixelascentroids",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "26ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_setvalues_array",
         "status": "pass",
-        "duration": "47ms"
+        "duration": "49ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_summarystats",
         "status": "pass",
-        "duration": "56ms"
+        "duration": "58ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_count",
@@ -4771,7 +4770,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_histogram",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "46ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_quantile",
@@ -4786,17 +4785,17 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_valuepercent",
         "status": "pass",
-        "duration": "62ms"
+        "duration": "55ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_bandmetadata",
         "status": "pass",
-        "duration": "19ms"
+        "duration": "20ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_pixelvalue",
         "status": "pass",
-        "duration": "31ms"
+        "duration": "30ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_neighborhood",
@@ -4806,7 +4805,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_nearestvalue",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "32ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_pixelofvalue",
@@ -4816,7 +4815,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_polygon",
         "status": "pass",
-        "duration": "41ms"
+        "duration": "43ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_setbandpath",
@@ -4836,17 +4835,17 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_asgdalraster",
         "status": "pass",
-        "duration": "63ms"
+        "duration": "68ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_astiff",
         "status": "pass",
-        "duration": "50ms"
+        "duration": "51ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_asjpeg",
         "status": "pass",
-        "duration": "38ms"
+        "duration": "39ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_aspng",
@@ -4866,22 +4865,22 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_gdalwarp",
         "status": "pass",
-        "duration": "1115ms"
+        "duration": "1117ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_gdalcontour",
         "status": "pass",
-        "duration": "22ms"
+        "duration": "21ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_asraster",
         "status": "pass",
-        "duration": "347ms"
+        "duration": "349ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_asrasteragg",
         "status": "pass",
-        "duration": "12ms"
+        "duration": "13ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_dumpvalues",
@@ -4898,7 +4897,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_createoverview",
         "status": "pass",
-        "duration": "1049ms"
+        "duration": "1056ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_mapalgebraexpr",
@@ -4913,52 +4912,52 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_mapalgebraexpr_2raster",
         "status": "pass",
-        "duration": "49ms"
+        "duration": "51ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_mapalgebrafct_2raster",
         "status": "pass",
-        "duration": "54ms"
+        "duration": "55ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_mapalgebrafctngb",
         "status": "pass",
-        "duration": "35ms"
+        "duration": "37ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_mapalgebrafctngb_userfunc",
         "status": "pass",
-        "duration": "38ms"
+        "duration": "39ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_intersection",
         "status": "pass",
-        "duration": "58ms"
+        "duration": "60ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_clip",
         "status": "pass",
-        "duration": "55ms"
+        "duration": "56ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_mapalgebra",
         "status": "pass",
-        "duration": "58ms"
+        "duration": "59ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_mapalgebra_expr",
         "status": "pass",
-        "duration": "94ms"
+        "duration": "95ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_mapalgebra_mask",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "47ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_union",
         "status": "pass",
-        "duration": "87ms"
+        "duration": "88ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_invdistweight4ma",
@@ -4977,7 +4976,7 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_setvalues_geomval",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "26ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_elevation_functions",
@@ -4994,32 +4993,32 @@
       {
         "name": "postgis_raster/raster/test/regress/rt_grayscale",
         "status": "pass",
-        "duration": "50ms"
+        "duration": "51ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_gist_relationships",
         "status": "pass",
-        "duration": "50ms"
+        "duration": "51ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_intersects",
         "status": "pass",
-        "duration": "66ms"
+        "duration": "67ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_samealignment",
         "status": "pass",
-        "duration": "29ms"
+        "duration": "30ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_geos_relationships",
         "status": "pass",
-        "duration": "56ms"
+        "duration": "57ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/rt_iscoveragetile",
         "status": "pass",
-        "duration": "45ms"
+        "duration": "49ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/bug_test_car5",
@@ -5029,7 +5028,7 @@
       {
         "name": "postgis_raster/raster/test/regress/permitted_gdal_drivers",
         "status": "pass",
-        "duration": "68ms"
+        "duration": "77ms"
       },
       {
         "name": "postgis_raster/raster/test/regress/tickets",
@@ -5046,12 +5045,12 @@
       {
         "name": "postgis_sfcgal/sfcgal/regress/regress_sfcgal",
         "status": "pass",
-        "duration": "357ms"
+        "duration": "359ms"
       },
       {
         "name": "postgis_sfcgal/sfcgal/regress/approximatemedialaxis",
         "status": "pass",
-        "duration": "13ms"
+        "duration": "12ms"
       },
       {
         "name": "postgis_sfcgal/sfcgal/regress/alphashape",
@@ -5066,12 +5065,12 @@
       {
         "name": "postgis_sfcgal/sfcgal/regress/extrudestraigthskeleton",
         "status": "pass",
-        "duration": "19ms"
+        "duration": "20ms"
       },
       {
         "name": "postgis_sfcgal/sfcgal/regress/visibility",
         "status": "pass",
-        "duration": "17ms"
+        "duration": "19ms"
       },
       {
         "name": "supabase_vault/supabase_vault",
@@ -5091,66 +5090,66 @@
       {
         "name": "vector/cast",
         "status": "pass",
-        "duration": "53ms"
+        "duration": "52ms"
       },
       {
         "name": "vector/copy",
         "status": "pass",
-        "duration": "35ms"
+        "duration": "36ms"
       },
       {
         "name": "vector/halfvec",
         "status": "pass",
-        "duration": "77ms"
+        "duration": "79ms"
       },
       {
         "name": "vector/hnsw_bit",
         "status": "pass",
-        "duration": "29ms"
+        "duration": "31ms"
       },
       {
         "name": "vector/hnsw_halfvec",
         "status": "pass",
-        "duration": "47ms"
+        "duration": "49ms"
       },
       {
         "name": "vector/hnsw_sparsevec",
         "status": "pass",
-        "duration": "62ms"
+        "duration": "64ms"
       },
       {
         "name": "vector/hnsw_vector",
         "status": "pass",
-        "duration": "84ms",
+        "duration": "87ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/vector/hnsw_vector.patch"
       },
       {
         "name": "vector/ivfflat_bit",
         "status": "pass",
-        "duration": "25ms"
+        "duration": "26ms"
       },
       {
         "name": "vector/ivfflat_halfvec",
         "status": "pass",
-        "duration": "30ms"
+        "duration": "32ms"
       },
       {
         "name": "vector/ivfflat_vector",
         "status": "pass",
-        "duration": "78ms",
+        "duration": "79ms",
         "patch_applied": true,
         "patch_path": "go/test/endtoend/pgregresstest/testdata/pg17/patches/external/vector/ivfflat_vector.patch"
       },
       {
         "name": "vector/sparsevec",
         "status": "pass",
-        "duration": "72ms"
+        "duration": "73ms"
       },
       {
         "name": "vector/vector_type",
         "status": "pass",
-        "duration": "78ms"
+        "duration": "81ms"
       },
       {
         "name": "wrappers/load",
